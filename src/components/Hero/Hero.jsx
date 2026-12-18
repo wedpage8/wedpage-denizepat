@@ -1,18 +1,7 @@
-import { FaArrowDown } from 'react-icons/fa6';
 import styles from './Hero.module.css';
 
-function formatDate(date, locale) {
-  return new Intl.DateTimeFormat(locale, {
-    weekday: 'long',
-    month: 'long',
-    day: 'numeric',
-    year: 'numeric',
-    timeZone: 'Asia/Manila',
-  }).format(new Date(date));
-}
-
 export default function Hero({ data }) {
-  const { copy, brideName, groomName, tagline, weddingDate, venue, heroImage, heroImageAlt, navigation } = data;
+  const { copy, brideName, groomName, heroImage, heroImageAlt, navigation } = data;
 
   return (
     <header className={styles.hero} style={{ '--hero-image': `url("${heroImage}")` }}>
@@ -35,17 +24,11 @@ export default function Hero({ data }) {
       <div id="top" className={styles.heroContent}>
         <p className={styles.eyebrow}>{copy.invitation}</p>
         <h1>{brideName}<span className={styles.ampersand}> & </span>{groomName}</h1>
-        <p className={styles.tagline}>{tagline}</p>
-        <div className={styles.dateBlock}>
-          <span>{copy.heroDateLabel}</span>
-          <time dateTime={weddingDate}>{formatDate(weddingDate, copy.dateTimeLocale)}</time>
-          <span>{venue}</span>
-        </div>
+        <p className={`${styles.eyebrow} ${styles.inviteLine}`}>{copy.heroDateLabel}</p>
         <a className={styles.scrollLink} href="#countdown" aria-label={copy.heroCta}>
-          <span>{copy.heroCta}</span><FaArrowDown aria-hidden="true" />
+          <span>{copy.heroCta}</span>
         </a>
       </div>
-      <span className={styles.sideNote} aria-hidden="true">{formatDate(weddingDate, copy.dateTimeLocale)}</span>
     </header>
   );
 }

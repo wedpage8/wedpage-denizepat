@@ -28,8 +28,7 @@
 }
 
 .nav,
-.heroContent,
-.sideNote {
+.heroContent {
   position: relative;
   z-index: 1;
 }
@@ -87,9 +86,7 @@
   animation: arrive 700ms ease both;
 }
 
-.eyebrow,
-.dateBlock > span,
-.scrollLink {
+.eyebrow {
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.16em;
@@ -97,6 +94,7 @@
 }
 
 .eyebrow { margin: 0 0 22px; color: var(--color-highlight); }
+.inviteLine { margin: 30px 0 5px; }
 
 .heroContent h1 {
   max-width: 900px;
@@ -108,33 +106,20 @@
 }
 
 .ampersand { color: var(--color-highlight); font-style: italic; }
-.tagline { margin: 22px 0 42px; font-size: 16px; }
-
-.dateBlock {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 9px 15px;
-  max-width: 650px;
-  padding-top: 18px;
-  border-top: 1px solid rgb(255 255 255 / 45%);
-}
-
-.dateBlock > span { color: var(--color-highlight); }
-.dateBlock time { font-family: 'Playfair Display', Georgia, serif; font-size: 19px; }
-
 .scrollLink {
   display: inline-flex;
   align-items: center;
   gap: 14px;
-  margin-top: 48px;
+  margin-top: 0;
   color: #fffdf8;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 400;
   text-decoration: none;
+  transition: color 160ms ease;
 }
 
-.scrollLink svg { color: var(--color-highlight); transition: transform 160ms ease; }
-.scrollLink:hover svg { transform: translateY(4px); }
-.sideNote { position: absolute; right: 30px; bottom: 66px; writing-mode: vertical-rl; font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; }
+.scrollLink:hover { color: var(--color-highlight); }
 
 @keyframes arrive {
   from { opacity: 0; transform: translateY(16px); }
@@ -150,12 +135,8 @@
   .navRsvp { gap: 7px; padding: 8px 0 8px 12px; font-size: 9px; }
   .heroContent { padding: 40px 26px 78px; }
   .heroContent h1 { font-size: clamp(56px, 13vw, 86px); }
-  .tagline { max-width: 280px; margin: 18px 0 32px; line-height: 1.6; }
-  .dateBlock { max-width: 330px; }
-  .dateBlock time { width: 100%; font-size: 18px; }
-  .dateBlock > span:last-child { font-size: 9px; }
-  .scrollLink { margin-top: 38px; font-size: 9px; }
-  .sideNote { display: none; }
+  .inviteLine { max-width: 280px; margin-top: 30px; line-height: 1.5; }
+  .scrollLink { font-size: 18px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

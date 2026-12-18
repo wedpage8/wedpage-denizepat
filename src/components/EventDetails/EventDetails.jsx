@@ -15,7 +15,9 @@ export default function EventDetails({ data }) {
           <article className={styles.event} key={event.name}>
             <span className={styles.eventNumber}>0{index + 1}</span>
             <h3>{event.name}</h3>
-            <p className={styles.eventDate}><time dateTime={weddingDate}>{event.date}</time></p>
+            {event.date && (
+              <p className={styles.eventDate}><time dateTime={weddingDate}>{event.date}</time></p>
+            )}
             <p className={styles.eventTime}><FaRegClock aria-hidden="true" />{event.time}</p>
             <p>{event.location}</p>
             <p className={styles.note}>{event.detail}</p>
