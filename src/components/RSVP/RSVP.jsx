@@ -39,6 +39,7 @@ export default function RSVP({ data }) {
           attendance,
           message: `Attendance: ${attendance}`,
           _subject: `Wedding RSVP: ${name}`,
+          _cc: data.rsvpCcEmail,
           _template: 'table',
           _honey: '',
         }),

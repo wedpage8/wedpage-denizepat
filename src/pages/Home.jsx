@@ -6,8 +6,8 @@ import Footer from '../components/Footer/Footer.jsx';
 import Gallery from '../components/Gallery/Gallery.jsx';
 import Hero from '../components/Hero/Hero.jsx';
 import Location from '../components/Location/Location.jsx';
+import Reminders from '../components/Reminders/Reminders.jsx';
 import RSVP from '../components/RSVP/RSVP.jsx';
-import Story from '../components/Story/Story.jsx';
 import weddingData from '../data/weddingData.js';
 
 export default function Home() {
@@ -34,10 +34,10 @@ export default function Home() {
       <Hero data={weddingData} />
       <main id="main-content">
         <Countdown data={weddingData} />
-        <Story data={weddingData} />
         <EventDetails data={weddingData} />
         <DressCode data={weddingData} />
         <Gallery data={weddingData} />
+        <Reminders data={weddingData} />
         <Location data={weddingData} />
         <RSVP data={weddingData} />
       </main>

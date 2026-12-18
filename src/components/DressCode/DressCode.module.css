@@ -1,6 +1,6 @@
 .section {
   padding: 112px 24px;
-  background: #eee9df;
+  background: #f0e7d8;
   text-align: center;
 }
 
@@ -18,7 +18,7 @@
 
 .attire {
   margin: 0;
-  color: var(--color-sage-deep);
+  color: var(--color-brown-deep);
   font-family: var(--font-display);
   font-size: clamp(25px, 3vw, 34px);
 }

@@ -33,40 +33,46 @@ export default function Gallery({ data }) {
                 aria-hidden={index !== activeIndex}
               >
                 <img src={image.src} alt={image.alt} loading={index === 0 ? 'eager' : 'lazy'} />
-                <span className={styles.index} aria-hidden="true">
-                  {String(index + 1).padStart(2, '0')} / {String(gallery.length).padStart(2, '0')}
-                </span>
               </figure>
             ))}
           </div>
-          <button
-            className={`${styles.control} ${styles.previous}`}
-            type="button"
-            aria-label={copy.galleryPrevious}
-            onClick={() => showSlide(activeIndex - 1)}
-          >
-            <FaChevronLeft aria-hidden="true" />
-          </button>
-          <button
-            className={`${styles.control} ${styles.next}`}
-            type="button"
-            aria-label={copy.galleryNext}
-            onClick={() => showSlide(activeIndex + 1)}
-          >
-            <FaChevronRight aria-hidden="true" />
-          </button>
         </div>
-        <div className={styles.indicators} aria-label={copy.gallerySlideNavigation}>
-          {gallery.map((image, index) => (
+        <div className={styles.rail}>
+          <span className={styles.counter} aria-hidden="true">
+            <span>{String(activeIndex + 1).padStart(2, '0')}</span>
+            <span className={styles.counterDivider}>/</span>
+            <span>{String(gallery.length).padStart(2, '0')}</span>
+          </span>
+          <div className={styles.indicators} role="group" aria-label={copy.gallerySlideNavigation}>
+            {gallery.map((image, index) => (
+              <button
+                className={`${styles.indicator} ${index === activeIndex ? styles.activeIndicator : ''}`}
+                key={image.src}
+                type="button"
+                aria-label={`${copy.galleryGoToSlide} ${index + 1}`}
+                aria-current={index === activeIndex ? 'true' : undefined}
+                onClick={() => showSlide(index)}
+              />
+            ))}
+          </div>
+          <div className={styles.controls}>
             <button
-              className={`${styles.indicator} ${index === activeIndex ? styles.activeIndicator : ''}`}
-              key={image.src}
+              className={styles.control}
               type="button"
-              aria-label={`${copy.galleryGoToSlide} ${index + 1}`}
-              aria-current={index === activeIndex ? 'true' : undefined}
-              onClick={() => showSlide(index)}
-            />
-          ))}
+              aria-label={copy.galleryPrevious}
+              onClick={() => showSlide(activeIndex - 1)}
+            >
+              <FaChevronLeft aria-hidden="true" />
+            </button>
+            <button
+              className={styles.control}
+              type="button"
+              aria-label={copy.galleryNext}
+              onClick={() => showSlide(activeIndex + 1)}
+            >
+              <FaChevronRight aria-hidden="true" />
+            </button>
+          </div>
         </div>
       </div>
     </section>

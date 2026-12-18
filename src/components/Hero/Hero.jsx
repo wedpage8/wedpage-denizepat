@@ -7,7 +7,7 @@ function formatDate(date, locale) {
     month: 'long',
     day: 'numeric',
     year: 'numeric',
-    timeZone: 'UTC',
+    timeZone: 'Asia/Manila',
   }).format(new Date(date));
 }
 

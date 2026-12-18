@@ -1,27 +1,55 @@
 .section {
-  padding: 96px 24px 104px;
+  padding: 88px 24px 94px;
+  border-block: 1px solid var(--color-line);
   color: var(--color-ink);
   text-align: center;
-  background: var(--color-paper);
+  background: #f1e8d9;
+}
+
+.section > :global(.eyebrow)::after {
+  display: block;
+  width: 30px;
+  height: 1px;
+  margin: 12px auto 0;
+  background: var(--color-bronze);
+  content: '';
 }
 
 .section h2 {
   max-width: 650px;
-  margin: 11px auto 42px;
+  margin: 15px auto 34px;
   font-family: var(--font-display);
   font-size: clamp(34px, 5vw, 52px);
   font-weight: 400;
   line-height: 1.15;
 }
 
-.timer { display: flex; justify-content: center; gap: clamp(24px, 7vw, 94px); }
-.unit { display: grid; gap: 8px; min-width: 64px; }
-.number { font-family: var(--font-display); font-size: clamp(40px, 6vw, 62px); line-height: 1; font-variant-numeric: tabular-nums; }
-.label { color: var(--color-sage-deep); font-size: 10px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
+.timer {
+  display: flex;
+  width: min(100%, 720px);
+  margin: 0 auto;
+  padding: 16px 0 12px;
+  border-block: 1px solid rgb(77 56 42 / 20%);
+}
+
+.unit {
+  display: grid;
+  flex: 1;
+  gap: 9px;
+  min-width: 0;
+  padding: 7px clamp(8px, 2.4vw, 28px);
+  border-right: 1px solid rgb(77 56 42 / 18%);
+}
+
+.unit:last-child { border-right: 0; }
+.number { color: var(--color-brown-deep); font-family: var(--font-display); font-size: clamp(40px, 5.5vw, 58px); line-height: 1; font-variant-numeric: tabular-nums; }
+.label { color: var(--color-muted); font-size: 9px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; }
 
 @media (max-width: 480px) {
-  .section { padding: 72px 18px 78px; }
-  .timer { gap: clamp(13px, 5vw, 26px); }
-  .unit { min-width: 48px; }
-  .label { font-size: 8px; }
+  .section { padding: 66px 14px 72px; }
+  .section h2 { margin-bottom: 27px; }
+  .timer { padding: 13px 0 10px; }
+  .unit { gap: 8px; padding: 6px 5px; }
+  .number { font-size: clamp(30px, 8.5vw, 36px); }
+  .label { font-size: 8px; letter-spacing: 0.1em; }
 }

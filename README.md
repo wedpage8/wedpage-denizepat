@@ -23,4 +23,4 @@ RSVP submissions send the guest's name and attendance choice to the FormSubmit e
 
 ## Deploy to GitHub Pages
 
-Pushing to `main` builds the site and deploys it to GitHub Pages with the included workflow. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**. The site will be available at `https://wedpage8.github.io/wedpage-template/`.
+Pushing to `main` builds the site and deploys it to GitHub Pages with the included workflow. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**. The workflow detects the repository name and configures the correct Pages asset path. The site will be available at `https://<owner>.github.io/<repository>/` (or at the root for a `<owner>.github.io` repository).

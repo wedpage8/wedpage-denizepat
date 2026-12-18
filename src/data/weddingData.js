@@ -1,92 +1,92 @@
+import heroImage from '../images/main.jpg';
+import galleryImage1 from '../images/1.JPG';
+import galleryImage2 from '../images/2.JPG';
+import galleryImage3 from '../images/3.JPG';
+import galleryImage4 from '../images/4.JPG';
+
 const weddingData = {
-  brideName: 'Clara',
-  groomName: 'James',
-  seoTitle: 'Clara & James | December 23, 2026',
-  seoDescription: 'Join Clara and James for a December wedding in Baguio City, Philippines.',
-  tagline: 'A weekend of love, good food, and dancing.',
-  weddingDate: '2026-12-23T16:00:00+08:00',
-  venue: 'Baguio City Cathedral',
-  address: 'Our Lady of Atonement Cathedral, Cathedral Loop, Baguio City, Benguet, Philippines',
-  heroImage:
-    'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2400&q=90',
-  heroImageAlt: 'An intimate outdoor wedding dinner beneath a canopy of lights',
+  brideName: 'Denize',
+  groomName: 'Pat',
+  seoTitle: 'Denize & Pat | February 19, 2027',
+  seoDescription: 'Join Denize and Pat on February 19, 2027 in Baguio City, Philippines.',
+  tagline: 'A day of love, good food, and dancing.',
+  weddingDate: '2027-02-19T00:00:00+08:00',
+  venue: 'St. Aloysius Gonzaga Parish',
+  address: 'St. Aloysius Gonzaga Parish, Saint Louis University, Bonifacio Street, Baguio City',
+  heroImage,
+  heroImageAlt: 'A couple holding hands as one partner wears an engagement ring',
   googleMapEmbedUrl:
-    'https://maps.google.com/maps?q=Baguio%20City%20Cathedral%2C%20Baguio%20City%2C%20Philippines&z=16&output=embed',
-  directionsUrl: 'https://maps.google.com/?q=Baguio+City+Cathedral,+Baguio+City,+Philippines',
-  rsvpEmailEndpoint: 'https://formsubmit.co/ajax/wedpage8@gmail.com',
+    'https://maps.google.com/maps?q=St.%20Aloysius%20Gonzaga%20Parish%2C%20Saint%20Louis%20University%2C%20Bonifacio%20Street%2C%20Baguio%20City&z=16&output=embed',
+  directionsUrl: 'https://maps.google.com/?q=St.+Aloysius+Gonzaga+Parish,+Saint+Louis+University,+Bonifacio+Street,+Baguio+City',
+  rsvpEmailEndpoint: 'https://formsubmit.co/ajax/lpatvincent21@gmail.com',
+  rsvpCcEmail: 'ddenize25@gmail.com',
   navigation: [
-    { label: 'Our story', href: '#story' },
     { label: 'The day', href: '#details' },
     { label: 'Dress code', href: '#dress-code' },
     { label: 'Gallery', href: '#gallery' },
+    { label: 'Reminders', href: '#reminders' },
     { label: 'Find us', href: '#location' },
   ],
   dressCode: {
-    attire: 'Cocktail attire',
-    note: 'For the cool Baguio evening, you may want to bring a light layer. We kindly invite you to wear any of these colors; please leave white and ivory for the couple.',
+    attire: 'Formal/ Semi-formal Attire',
+    note: {
+      before: 'We invite our guests to wear formal or semi-formal attire in any shade of ',
+      emphasis: 'BROWN',
+      after: '.',
+    },
     colors: [
-      { name: 'Sage', hex: '#A8BBA2' },
-      { name: 'Dusty blue', hex: '#9BAFC0' },
-      { name: 'Muted rose', hex: '#C99C98' },
-      { name: 'Warm taupe', hex: '#B5A28D' },
+      { hex: '#D3BBA0' },
+      { hex: '#B98255' },
+      { hex: '#835438' },
+      { hex: '#4D382A' },
     ],
   },
-  story: [
-    {
-      date: 'October 2019',
-      title: 'A little serendipity',
-      description:
-        'A missed train, one very patient barista, and a shared table at a neighborhood coffee shop. We talked until the place closed, then walked home the long way.',
-    },
-    {
-      date: 'June 2022',
-      title: 'Our favorite kind of ordinary',
-      description:
-        'Weekend farmers markets became Sunday rituals, our bookshelf doubled in size, and every place started to feel a little more like home.',
-    },
-    {
-      date: 'December 2025',
-      title: 'The easiest yes',
-      description:
-        'On a sunny trail with our favorite view in sight, James asked the question. Clara said yes before he could finish asking it.',
-    },
-  ],
   events: [
     {
       name: 'Ceremony',
-      time: '4:00 in the afternoon',
-      date: 'Wednesday, December 23',
-      detail: 'Please arrive by 3:30 PM',
-      location: 'Baguio City Cathedral',
+      time: '9:30 AM',
+      date: 'Friday, February 19, 2027',
+      detail: 'Saint Louis University, Bonifacio Street, Baguio City',
+      location: 'St. Aloysius Gonzaga Parish',
     },
     {
-      name: 'Dinner & dancing',
-      time: '5:30 in the evening',
-      date: 'Wednesday, December 23',
-      detail: 'Cocktail attire, garden-friendly shoes',
-      location: 'Camp John Hay, Baguio City',
+      name: 'Reception',
+      time: 'After the ceremony',
+      date: 'Friday, February 19, 2027',
+      detail: 'Outlook Drive, Baguio City',
+      location: "Valencia's Restaurant",
     },
   ],
   gallery: [
     {
-      src: 'https://images.unsplash.com/photo-1732147124876-669f11fecd14?fm=jpg&q=60&w=1100&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
-      alt: 'A couple standing together in a field of tall grass',
+      src: galleryImage1,
+      alt: 'Denize and Pat sharing a quiet moment together outdoors.',
     },
     {
-      src: 'https://images.unsplash.com/photo-1790220324516-e97a2c7236fd?fm=jpg&q=60&w=1100&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
-      alt: 'A couple dancing in a park near a green bridge',
+      src: galleryImage2,
+      alt: 'Denize and Pat standing together beneath the trees.',
     },
     {
-      src: 'https://images.unsplash.com/photo-1739249949379-19fc0c9799a1?fm=jpg&q=60&w=1100&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
-      alt: 'A couple holding hands outdoors',
+      src: galleryImage3,
+      alt: 'Denize and Pat embracing outdoors.',
     },
     {
-      src: 'https://images.unsplash.com/photo-1762799585016-4d77970a885a?fm=jpg&q=60&w=1100&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
-      alt: 'A couple embracing outdoors at sunset',
+      src: galleryImage4,
+      alt: 'Denize and Pat together beneath a tree in the woods.',
+    },
+  ],
+  reminders: [
+    {
+      title: 'Gift Guide',
+      text: 'Your presence and prayers are all that we request, but if you desire to give nonetheless, a monetary gift is one we suggest.',
     },
     {
-      src: 'https://images.unsplash.com/photo-1776458026414-8b84103bf315?fm=jpg&q=60&w=1100&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
-      alt: 'A couple embracing with mountains behind them',
+      title: 'Note on Plus Ones',
+      text: "Our wedding will be a small and intimate celebration. We carefully planned our day around a specific number of guests. As much as we'd like to open our wedding to extended family and friends, we're not in a position to do so.",
+    },
+    {
+      title: 'A Note on Children',
+      text: 'While we love your little ones, we have decided to keep our wedding adults only event and hope that parents can enjoy the day off.',
     },
   ],
   copy: {
@@ -95,8 +95,8 @@ const weddingData = {
     invitation: 'Together with our families',
     heroDateLabel: 'Please join us',
     heroCta: 'Join us in celebrating',
-    countdownEyebrow: 'Until we say “I do”',
-    countdownHeading: 'The day is getting closer',
+    countdownEyebrow: 'Until the wedding day',
+    countdownHeading: 'February 19 is getting closer',
     countdownUnits: ['Days', 'Hours', 'Minutes', 'Seconds'],
     countdownComplete: 'Today is the day. We cannot wait to celebrate with you.',
     storyEyebrow: 'How it began',
@@ -113,13 +113,14 @@ const weddingData = {
     galleryGoToSlide: 'Go to photo',
     gallerySlideNavigation: 'Choose a gallery photo',
     gallerySlideOf: 'of',
+    remindersHeading: 'Gentle Reminders',
     locationEyebrow: 'We saved you a seat',
     locationHeading: 'Meet us in Baguio City',
     directions: 'Get directions',
     locationNote: 'More travel details will be shared with your invitation.',
     rsvpEyebrow: 'We hope you can make it',
     rsvpHeading: 'Be part of our day',
-    rsvpDescription: 'Kindly reply by November 23, 2026.',
+    rsvpDescription: 'Kindly let us know if you can join us.',
     rsvpNavCta: 'Kindly reply',
     rsvpNameLabel: 'Full name',
     rsvpAttendanceLabel: 'Will you be joining us?',
@@ -138,7 +139,7 @@ const weddingData = {
     newTab: 'Opens in a new tab',
     footerNote: 'Made with love, for the people we love.',
     backToTop: 'Back to top',
-    mapTitle: 'Map of Baguio City Cathedral',
+    mapTitle: 'Map of St. Aloysius Gonzaga Parish in Baguio City',
     dateTimeLocale: 'en-US',
   },
 };

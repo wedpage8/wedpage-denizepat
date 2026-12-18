@@ -9,17 +9,18 @@ export default function DressCode({ data }) {
         <p className="eyebrow">{copy.dressCodeEyebrow}</p>
         <h2 id="dress-code-heading">{copy.dressCodeHeading}</h2>
         <p className={styles.attire}>{dressCode.attire}</p>
-        <p className={styles.note}>{dressCode.note}</p>
+        <p className={styles.note}>
+          {dressCode.note.before}<strong>{dressCode.note.emphasis}</strong>{dressCode.note.after}
+        </p>
         <h3 className={styles.paletteHeading}>{copy.dressCodePaletteLabel}</h3>
         <ul className={styles.palette}>
-          {dressCode.colors.map(({ name, hex }) => (
-            <li className={styles.color} key={name}>
+          {dressCode.colors.map(({ hex }) => (
+            <li className={styles.color} key={hex}>
               <span
                 className={styles.swatch}
                 style={{ '--swatch-color': hex }}
                 aria-hidden="true"
               />
-              <span>{name}</span>
             </li>
           ))}
         </ul>

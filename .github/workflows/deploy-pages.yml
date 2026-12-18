@@ -33,7 +33,13 @@ jobs:
       - name: Verify Pages build output
         run: |
           test -f dist/index.html
-          grep -q '"/wedpage-template/assets/' dist/index.html
+          repository_name="${GITHUB_REPOSITORY#*/}"
+          if [[ "$repository_name" == *.github.io ]]; then
+            asset_path="/assets/"
+          else
+            asset_path="/$repository_name/assets/"
+          fi
+          grep -q "\"$asset_path" dist/index.html
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
