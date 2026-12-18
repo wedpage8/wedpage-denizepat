@@ -28,7 +28,7 @@ const weddingData = {
     { label: 'Find us', href: '#location' },
   ],
   dressCode: {
-    attire: 'Formal/ Semi-formal Attire',
+    attire: 'Formal / Semi-formal Attire',
     note: {
       before: 'We invite our guests to wear formal or semi-formal attire in any shade of ',
       emphasis: 'BROWN',

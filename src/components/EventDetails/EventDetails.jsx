@@ -2,7 +2,7 @@ import { FaRegClock } from 'react-icons/fa6';
 import styles from './EventDetails.module.css';
 
 export default function EventDetails({ data }) {
-  const { events, weddingDate, address, copy } = data;
+  const { events, weddingDate, copy } = data;
 
   return (
     <section className={styles.section} id="details" aria-labelledby="details-heading">
@@ -22,7 +22,6 @@ export default function EventDetails({ data }) {
           </article>
         ))}
       </div>
-      <p className={styles.address}>{address}</p>
     </section>
   );
 }
